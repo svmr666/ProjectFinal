@@ -1,0 +1,825 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Hanuman:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Hanuman:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, #83b5d3, #ffffff);
+  position: relative;
+}
+.Container {
+  width: 1440px;
+  margin: auto;
+}
+
+#Hero {
+  background-image: url(images/Hero.png);
+  width: 100%;
+  height: 773px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+header {
+  width: 1440px;
+  height: 100px;
+  display: flex;
+  margin: auto;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  z-index: 999;
+  position: fixed;
+}
+
+.pinelogo {
+  width: 100px;
+  height: 34px;
+}
+.HeroText {
+  width: 392px;
+  height: 22px;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  flex-direction: row;
+  color: white;
+  justify-content: space-around;
+  font-family: Inter;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.LanguageChanger {
+  background-color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.TextContainer {
+  width: 618px;
+  height: 394px;
+  text-align: center;
+  color: #e8edf2;
+  font-family: Bebas Neue;
+  margin-left: 411px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.Pure {
+  margin: 0;
+  height: 80px;
+  font-size: 80px;
+  opacity: 0.72;
+  text-align: center;
+}
+.Awaits {
+  margin: 0;
+  height: 250px;
+  font-size: 250px;
+  text-align: center;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+.year {
+  margin: 0;
+  height: 64px;
+  font-family: Hanuman;
+  font-size: 64px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#Location {
+  background-image: url(images/Location\ image.png);
+  width: 1442px;
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.cart {
+  position: relative;
+  width: 275px;
+  height: 370px;
+  align-items: start;
+  display: flex;
+  justify-content: center;
+}
+
+.cartImg {
+  width: 275px;
+  height: 370px;
+  border-radius: 40px;
+  box-shadow:
+    -8px -8px 0px 0px rgba(46, 65, 71, 0.4),
+    8px 8px 0px 0px rgba(41, 114, 139, 0.25);
+  background: #9db8da;
+  opacity: 0.8;
+}
+
+.cartImg:hover {
+  filter: brightness(0.5);
+}
+
+.cartText {
+  position: absolute;
+  left: 50%;
+  top: 55%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 37px;
+  font-family: Bebas Neue;
+  width: 232px;
+  height: 88px;
+  opacity: 0.8;
+  text-shadow: 0px 4px 4.9px black;
+  text-align: center;
+}
+
+#Roadmap {
+  background-image: url(images/Roadmap\ image.png);
+  width: 1440px;
+  height: 1022px;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.roadmapText {
+  position: absolute;
+  margin-top: 120px;
+  width: 1442px;
+  height: auto;
+  column-gap: 10px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.Destination {
+  width: auto;
+  height: auto;
+  font-family: "Inter";
+  font-size: 42px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.Pack {
+  width: auto;
+  height: auto;
+  font-family: "Inter";
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+  color: #18181b;
+  opacity: 0.7;
+}
+.roadborder {
+  width: 1200px;
+  height: 640px;
+  position: absolute;
+  margin-left: 120px;
+  margin-top: 264px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  align-items: center;
+}
+.roadborder1 {
+  width: 513px;
+  height: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.roadborder2 {
+  width: 647px;
+  height: 640px;
+  position: relative;
+}
+
+.sukhborder {
+  background-color: #eee9d9;
+  width: 513px;
+  height: 112px;
+  border-radius: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-sizing: border-box;
+  opacity: 0.8;
+}
+
+.sukhLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sukhTitle {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+  font-family: "Inter";
+}
+
+.sukhLocation {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+}
+
+.ulaanbator {
+  font-size: 12px;
+  font-family: "Montserrat";
+  font-weight: 400;
+}
+
+.day {
+  background-color: white;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: "Inter";
+}
+
+.sukh {
+  position: absolute;
+  margin-left: 912px;
+  margin-top: 65px;
+  width: 245px;
+  height: 245px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 999;
+  transition: opacity 0s ease;
+}
+
+.sukhborder:hover {
+  outline: 3px solid white;
+}
+.sukhborder:hover + .sukh {
+  opacity: 1;
+}
+
+.amarborder {
+  background-color: #8bb8c1;
+  width: 513px;
+  height: 112px;
+  border-radius: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-sizing: border-box;
+  opacity: 0.8;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+}
+
+.ulaanbator {
+  font-size: 12px;
+  font-family: "Montserrat";
+  font-weight: 400;
+}
+
+.amar {
+  position: absolute;
+  margin-left: 716px;
+  margin-top: -46px;
+  width: 245px;
+  height: 245px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 999;
+  transition: opacity 0s ease;
+}
+
+.amarborder:hover {
+  outline: 3px solid white;
+}
+.amarborder:hover + .amar {
+  opacity: 1;
+}
+.pin {
+  position: absolute;
+  margin-left: 825px;
+  margin-top: 30px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 999;
+  transition: opacity 0s ease;
+}
+.amarborder:hover + .amar + .pin {
+  opacity: 1;
+}
+
+.khorgoborder {
+  background-color: #aad8d7;
+  width: 513px;
+  height: 112px;
+  border-radius: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-sizing: border-box;
+  opacity: 0.8;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+}
+
+.ulaanbator {
+  font-size: 12px;
+  font-family: "Montserrat";
+  font-weight: 400;
+}
+
+.khorgo {
+  position: absolute;
+  margin-left: 583px;
+  margin-top: 82px;
+  width: 245px;
+  height: 245px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 999;
+  transition: opacity 0s ease;
+}
+
+.khorgoborder:hover {
+  outline: 3px solid white;
+}
+.khorgoborder:hover + .khorgo {
+  opacity: 1;
+}
+.pin2 {
+  position: absolute;
+  margin-left: 660px;
+  margin-top: 164px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 999;
+  transition: opacity 0s ease;
+}
+.khorgoborder:hover + .khorgo + .pin2 {
+  opacity: 1;
+}
+
+.terkhborder {
+  background-color: #8bc0bd;
+  width: 513px;
+  height: 112px;
+  border-radius: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-sizing: border-box;
+  opacity: 0.8;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+}
+
+.ulaanbator {
+  font-size: 12px;
+  font-family: "Montserrat";
+  font-weight: 400;
+}
+
+.terkh {
+  position: absolute;
+  margin-left: 532px;
+  margin-top: -84px;
+  width: 245px;
+  height: 245px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 999;
+  transition: opacity 0s ease;
+}
+
+.terkhborder:hover {
+  outline: 3px solid white;
+}
+.terkhborder:hover + .terkh {
+  opacity: 1;
+}
+.pin3 {
+  position: absolute;
+  margin-left: 626px;
+  margin-top: -40px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 999;
+  transition: opacity 0s ease;
+}
+.terkhborder:hover + .terkh + .pin3 {
+  opacity: 1;
+}
+
+.khuvsgulborder {
+  background-color: #97cce0;
+  width: 513px;
+  height: 112px;
+  border-radius: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-sizing: border-box;
+  opacity: 0.8;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+}
+
+.ulaanbator {
+  font-size: 12px;
+  font-family: "Montserrat";
+  font-weight: 400;
+}
+
+.khuv {
+  position: absolute;
+  margin-left: 699px;
+  margin-top: -80px;
+  width: 245px;
+  height: 245px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 999;
+  transition: opacity 0s ease;
+}
+
+.khuvsgulborder:hover {
+  outline: 3px solid white;
+}
+.khuvsgulborder:hover + .khuv {
+  opacity: 1;
+}
+.pin4 {
+  position: absolute;
+  margin-left: 832px;
+  margin-top: 42px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 999;
+  transition: opacity 0s ease;
+}
+.khuvsgulborder:hover + .khuv + .pin4 {
+  opacity: 1;
+}
+
+.mapPin {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  margin-left: 279px;
+  margin-top: 42px;
+}
+
+.mapPin2 {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  margin-left: 107px;
+  margin-top: 164px;
+}
+.mapPin3 {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  margin-left: 279px;
+  margin-top: 416px;
+}
+.mapPin4 {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  margin-left: 492px;
+  margin-top: 181px;
+}
+
+#End {
+  background-image: url(images/Footer.png);
+  width: 1440px;
+  height: 1120px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.endText1 {
+  width: 1442px;
+  height: 52px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  font-weight: 600;
+  font-size: 42px;
+  font-family: Inter;
+  margin-bottom: 10px;
+}
+.endText2 {
+  width: 1442px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  font-weight: 500;
+  font-size: 20px;
+  font-family: Inter;
+  color: #18181b;
+  opacity: 0.7;
+}
+
+.priceContainer {
+  width: 1200px;
+  height: 527px;
+  margin-top: 79px;
+  margin-left: 119px;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 24px;
+}
+.priceBorder {
+  background-color: white;
+  width: 384px;
+  height: 527px;
+  border-radius: 40px;
+  cursor: pointer;
+}
+.priceTextWrap {
+  width: 384px;
+  height: 92px;
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+.zurh {
+  width: 36px;
+  height: 36px;
+  margin-left: 24px;
+}
+.packageText {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: "Inter";
+}
+.packageText2 {
+  width: 336px;
+  height: 290px;
+  margin: auto;
+}
+.packWrap {
+  width: 336px;
+  height: 78px;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 10px;
+}
+.packWrap2 {
+  width: 336px;
+  height: 180px;
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.price {
+  width: 336px;
+  height: 49px;
+  display: flex;
+  justify-content: flex-start;
+  font-size: 40px;
+  font-weight: 600;
+  font-family: "Montserrat";
+  color: #303030;
+}
+.price2 {
+  width: 336px;
+  height: 19px;
+  font-family: "Inter";
+  display: flex;
+  justify-content: flex-start;
+  font-weight: 500;
+  color: #919191;
+}
+
+.includes {
+  width: 336px;
+  height: 22px;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: "Inter";
+  margin-left: 40px;
+}
+
+.check {
+  width: 20px;
+  height: 20px;
+}
+.pricetext {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: "Inter";
+  color: #3f4145;
+}
+
+.button {
+  background-color: #a4d1e2;
+  width: 336px;
+  height: 48px;
+  border-radius: 40px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter";
+  font-size: 16;
+  font-weight: 600;
+  margin-top: 37px;
+  cursor: pointer;
+}
+
+.priceBorder:hover {
+  box-shadow:
+    -8px -8px 0px 0px rgba(46, 65, 71, 0.4),
+    8px 8px 0px 0px rgba(41, 114, 139, 0.25);
+}
+.priceBorder:hover .button {
+  background-color: black;
+  color: white;
+}
+
+.popular {
+  background-color: #6972b5;
+  width: 91px;
+  height: 27px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  border-radius: 40px;
+  margin-left: auto;
+  margin-top: 0;
+  font-family: "Inter";
+  font-size: 16px;
+}
+.price3 {
+  width: 336px;
+  height: 19px;
+  font-family: "Inter";
+  display: flex;
+  justify-content: space-around;
+  font-weight: 500;
+  color: #919191;
+  align-items: center;
+}
+.footerWrap {
+  width: 1440px;
+  height: 204px;
+  margin: auto;
+  background-color: #9fc6de;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.footerBorder {
+  width: 1200px;
+  height: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footerIconWrap {
+  width: 358px;
+  height: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+.footerPineWrap {
+  width: 101px;
+  height: 35px;
+}
+
+.iconborder {
+  background-color: white;
+  width: 167px;
+  height: 44px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  color: #6972b5;
+  font-family: "Montserrat";
+  font-weight: 700;
+  gap: 10px;
+}
+.footerIcon {
+  width: 24px;
+  height: 24px;
+}
